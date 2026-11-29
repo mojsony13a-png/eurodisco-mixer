@@ -33,8 +33,8 @@ A pure **NumPy / SciPy** multi-track 80s Eurodisco & Modern Talking-inspired ste
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
-   cd eurodisco-mixer
+  git clone https://github.com/mojsony13a-png/eurodisco-mixer.git
+  cd eurodisco-mixer
    ```
 
 2. **Install dependencies:**
